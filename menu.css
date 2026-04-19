@@ -1,0 +1,159 @@
+body{
+    background-color: rgb(51, 17, 4);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 20px;
+}
+.navbar .logo-img{
+    height: 50px;
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+}
+.nav-links li{
+    margin: 0 15px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+.nav-links a:hover{
+    color: gold;
+}
+.main{
+    background-color: rgb(20, 7, 3);
+}
+.first{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+    font-size: 30px;
+}
+.btni{
+    width: 120px;
+height: 36.48994445800781;
+gap: 5.57px;
+padding-top: 9.74px;
+padding-right: 22.27px;
+padding-bottom: 9.74px;
+padding-left: 22.27px;
+border-radius: 40px;
+border: 2px solid rgb(20, 7, 3);
+color: rgb(20, 7, 3);
+text-decoration: none;
+}
+.btn{
+    width: 120px;
+height: 36.48994445800781;
+gap: 5.57px;
+padding-top: 9.74px;
+padding-right: 22.27px;
+padding-bottom: 9.74px;
+padding-left: 22.27px;
+border-radius: 40px;
+background-color: #F9C06A;
+color: rgb(0, 0, 0);
+text-decoration: none;
+}
+.box {
+      padding: 4px;
+      background-color: rgb(0, 0, 0);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      transition: transform 0.3s ease; 
+      border-radius: 20px;
+      gap: 20px;
+      color: white;
+    }
+
+    .box:hover {
+      transform: scale(1.1);
+    }
+.card-img-top{
+    width: 260px;
+    border-radius: 20px;
+}
+.card-body{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.inner{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+.inner1{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+}
+.card-title{
+    color: rgb(51, 27, 4);
+}
+.card-img-top{
+    width: 260px;
+    border-radius: 20px;
+    height: 180px;
+}
+.one{
+    display: flex;
+    flex-direction: row; 
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+
+}
+.card-img{
+    width: 200px;
+    height: 200px;
+}
+.end{
+  background-image: url(fotter_image.png);
+  background-size: cover;
+  background-color: rgb(51, 17, 4);
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 80px;
+  gap: 50px;
+  font-family: "Varela Round", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.end1{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: white; 
+  font-size: 18px;
+}
+.end3{
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.icon{
+  display: flex;
+  gap: 30px;
+}
